@@ -1,0 +1,8 @@
+{
+  "forwardPorts":,
+  "portsAttributes": {
+    "10000": {
+      "visibility": "public"
+    }
+  }
+}
